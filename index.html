@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>PetNet app prototype</title>
+<meta name="claude:search" content="Interactive showcase of PetNet, a mobile app concept for pet adoption, pet profiles, lost pets and animal rescue. Visitors tap through the clickable app prototype inside a phone mockup on desktop and tablet, or full screen on a phone, and can jump to guided journeys. Soft white-to-pink gradient page that changes colour with the section, warm and playful product design portfolio piece.">
+<meta name="description" content="Explore PetNet, a mobile app concept that brings pet adoption, lost pets and animal rescue together. A clickable prototype by Dragan Shojic.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFFFFF">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="PetNet">
+<meta property="og:type" content="website">
+<meta property="og:title" content="PetNet app prototype">
+<meta property="og:description" content="Pet adoption, lost pets and animal rescue in one app. Tap through the clickable prototype.">
+<meta property="og:url" content="https://dragan-sh.github.io/petnet/">
+<meta property="og:image" content="https://dragan-sh.github.io/petnet/assets/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/app-icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/app-icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preload" href="assets/fonts/google-sans-flex.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/prototype.css">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body data-section="adopt">
+<div class="room" aria-hidden="true"><i data-tint="adopt"></i><i data-tint="pets"></i><i data-tint="lost"></i><i data-tint="help"></i><i data-tint="shelter"></i></div>
+
+<div class="page">
+  <section class="intro" aria-label="About PetNet">
+    <img class="logo" src="assets/img/logo.svg" alt="PetNet" width="310" height="100">
+    <div class="start">
+    <h1>Adoption, lost pets and rescue in one app</h1>
+    <p class="lead">PetNet is a mobile app concept for adopters, owners, neighbours and shelters. The phone is a working prototype, so tap around freely or start with one of these.</p>
+    <nav class="journeys" aria-label="Guided starting points">
+      <a href="#adopt" data-go="s2-1" data-flows="2 4"><span class="ic"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" ><path d="M11 5H13"/><path d="M19 12C18.333 17.333 16.667 20 14 20H10C7.333 20 5.667 17.333 5 12"/><path d="M11 16C11 16.667 11.333 17 12 17C12.667 17 13 16.667 13 16H11Z"/><path d="M12 18V20"/><path d="M10 11V11.01"/><path d="M14 11V11.01"/><path d="M4.99952 4L10.9995 4.97L4.76152 11.658C4.58629 11.855 4.34167 11.9765 4.07885 11.9972C3.81604 12.0179 3.55541 11.9361 3.35152 11.769C3.21324 11.6565 3.10929 11.5074 3.05149 11.3388C2.99368 11.1702 2.98434 10.9887 3.02452 10.815L4.99952 4Z"/><path d="M19 4L13 4.97L19.238 11.658C19.596 12.066 20.227 12.116 20.648 11.769C20.7863 11.6565 20.8902 11.5074 20.948 11.3388C21.0058 11.1702 21.0152 10.9887 20.975 10.815L19 4Z"/></svg></span><span><b>Adopt a pet</b><small>Browse, filter and send a request</small></span></a>
+      <a href="#lifestyle-quiz" data-go="s3-1" data-flows="3"><span class="ic"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" ><path d="M19.5013 12.5678L12.0013 19.9958L4.50128 12.5678C4.00658 12.0864 3.61692 11.5078 3.35683 10.8684C3.09673 10.229 2.97184 9.54273 2.99002 8.85272C3.00819 8.1627 3.16904 7.48392 3.46244 6.85912C3.75583 6.23432 4.17541 5.67704 4.69476 5.22236C5.21411 4.76769 5.82198 4.42547 6.48009 4.21726C7.1382 4.00906 7.83228 3.93937 8.51865 4.01258C9.20501 4.0858 9.86878 4.30034 10.4682 4.64269C11.0675 4.98504 11.5895 5.44778 12.0013 6.00178C12.4148 5.4518 12.9374 4.9931 13.5364 4.65439C14.1353 4.31567 14.7978 4.10423 15.4822 4.0333C16.1666 3.96237 16.8584 4.03348 17.5141 4.24217C18.1697 4.45087 18.7753 4.79266 19.2928 5.24615C19.8104 5.69964 20.2287 6.25507 20.5217 6.87767C20.8147 7.50028 20.976 8.17667 20.9956 8.86449C21.0152 9.55232 20.8925 10.2368 20.6354 10.875C20.3783 11.5133 19.9922 12.0916 19.5013 12.5738"/></svg></span><span><b>Find a match</b><small>Get pets that suit your home and routine</small></span></a>
+      <a href="#last-seen" data-go="s6-1" data-flows="6"><span class="ic"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" ><path d="M10 5C10 4.46957 10.2107 3.96086 10.5858 3.58579C10.9609 3.21071 11.4696 3 12 3C12.5304 3 13.0391 3.21071 13.4142 3.58579C13.7893 3.96086 14 4.46957 14 5C15.1484 5.54303 16.1274 6.38833 16.8321 7.4453C17.5367 8.50227 17.9404 9.73107 18 11V14C18.0753 14.6217 18.2954 15.2171 18.6428 15.7381C18.9902 16.2592 19.4551 16.6914 20 17H4C4.54494 16.6914 5.00981 16.2592 5.35719 15.7381C5.70457 15.2171 5.92474 14.6217 6 14V11C6.05956 9.73107 6.4633 8.50227 7.16795 7.4453C7.8726 6.38833 8.85159 5.54303 10 5Z"/><path d="M9 17V18C9 18.7956 9.31607 19.5587 9.87868 20.1213C10.4413 20.6839 11.2044 21 12 21C12.7956 21 13.5587 20.6839 14.1213 20.1213C14.6839 19.5587 15 18.7956 15 18V17"/><path d="M21.001 6.727C20.3451 5.30025 19.3926 4.02969 18.207 3"/><path d="M3 6.727C3.65535 5.30044 4.60715 4.0299 5.792 3"/></svg></span><span><b>Report a lost pet</b><small>Alert the neighbourhood in four steps</small></span></a>
+      <a href="#stay-safe" data-go="s9-1" data-flows="9"><span class="ic"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" ><path d="M11 18L9 17L3 20V7L9 4L15 7L21 4V12"/><path d="M9 4V17"/><path d="M15 7V12"/><path d="M15 18C15 18.7956 15.3161 19.5587 15.8787 20.1213C16.4413 20.6839 17.2044 21 18 21C18.7956 21 19.5587 20.6839 20.1213 20.1213C20.6839 19.5587 21 18.7956 21 18C21 17.2044 20.6839 16.4413 20.1213 15.8787C19.5587 15.3161 18.7956 15 18 15C17.2044 15 16.4413 15.3161 15.8787 15.8787C15.3161 16.4413 15 17.2044 15 18Z"/><path d="M20.1992 20.1992L21.9992 21.9992"/></svg></span><span><b>Help an injured animal</b><small>Safety first, then the nearest vet or rescue</small></span></a>
+      <a href="#shelter-dashboard" data-go="s10-4" data-flows="10 11 12"><span class="ic"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" ><path d="M4 5C4 4.73478 4.10536 4.48043 4.29289 4.29289C4.48043 4.10536 4.73478 4 5 4H9C9.26522 4 9.51957 4.10536 9.70711 4.29289C9.89464 4.48043 10 4.73478 10 5V9C10 9.26522 9.89464 9.51957 9.70711 9.70711C9.51957 9.89464 9.26522 10 9 10H5C4.73478 10 4.48043 9.89464 4.29289 9.70711C4.10536 9.51957 4 9.26522 4 9V5Z"/><path d="M14 5C14 4.73478 14.1054 4.48043 14.2929 4.29289C14.4804 4.10536 14.7348 4 15 4H19C19.2652 4 19.5196 4.10536 19.7071 4.29289C19.8946 4.48043 20 4.73478 20 5V9C20 9.26522 19.8946 9.51957 19.7071 9.70711C19.5196 9.89464 19.2652 10 19 10H15C14.7348 10 14.4804 9.89464 14.2929 9.70711C14.1054 9.51957 14 9.26522 14 9V5Z"/><path d="M4 15C4 14.7348 4.10536 14.4804 4.29289 14.2929C4.48043 14.1054 4.73478 14 5 14H9C9.26522 14 9.51957 14.1054 9.70711 14.2929C9.89464 14.4804 10 14.7348 10 15V19C10 19.2652 9.89464 19.5196 9.70711 19.7071C9.51957 19.8946 9.26522 20 9 20H5C4.73478 20 4.48043 19.8946 4.29289 19.7071C4.10536 19.5196 4 19.2652 4 19V15Z"/><path d="M14 15C14 14.7348 14.1054 14.4804 14.2929 14.2929C14.4804 14.1054 14.7348 14 15 14H19C19.2652 14 19.5196 14.1054 19.7071 14.2929C19.8946 14.4804 20 14.7348 20 15V19C20 19.2652 19.8946 19.5196 19.7071 19.7071C19.5196 19.8946 19.2652 20 19 20H15C14.7348 20 14.4804 19.8946 14.2929 19.7071C14.1054 19.5196 14 19.2652 14 19V15Z"/></svg></span><span><b>Run a shelter</b><small>Publish pets and answer requests</small></span></a>
+    </nav>
+    </div>
+    <p class="foot"><a href="#welcome" data-go="Main" class="restart"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" ><path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></svg>Start from the beginning</a><span>Designed by <a href="https://draganshojic.com">Dragan Shojic</a></span></p>
+  </section>
+
+  <div class="stage" id="stage">
+    <div class="device" id="device">
+      <span class="key k1"></span><span class="key k2"></span><span class="key k3"></span><span class="key k4"></span>
+      <div class="glass">
+        <main class="app" id="app" aria-label="PetNet app prototype">
+          <div class="views" id="views"></div>
+          <div class="status" aria-hidden="true">
+            <span>9:41</span><i class="island"></i>
+            <svg width="68" height="14" viewBox="0 0 68 14" fill="currentColor"><rect x="0" y="8" width="3" height="5" rx="1"/><rect x="5" y="5.5" width="3" height="7.5" rx="1"/><rect x="10" y="3" width="3" height="10" rx="1"/><rect x="15" y="0.5" width="3" height="12.5" rx="1"/><path d="M31 3.2c2.3 0 4.400.9 6 2.400l1.100-1.200A10.300 10.300 0 0 0 31 1.500a10.300 10.300 0 0 0-7.100 2.900L25 5.600a8.700 8.700 0 0 1 6-2.400zm0 3.700c1.300 0 2.500.5 3.400 1.300l1.100-1.200A6.600 6.600 0 0 0 31 5.200a6.600 6.600 0 0 0-4.500 1.800l1.100 1.200c.9-.8 2.100-1.300 3.400-1.300zm0 3.600-2 1.300 2 1.900 2-1.900z"/><rect x="43.500" y="1" width="21" height="11.500" rx="3.500" fill="none" stroke="currentColor" opacity=".45"/><rect x="45" y="2.500" width="18" height="8.500" rx="2.200"/><rect x="65.800" y="5" width="1.600" height="3.800" rx=".8" opacity=".5"/></svg>
+          </div>
+          <div class="homebar" aria-hidden="true"></div>
+        </main>
+      </div>
+    </div>
+  </div>
+</div>
+<p class="rotate">Turn your phone upright to explore PetNet.</p>
+<noscript><p style="padding:24px">The PetNet prototype needs JavaScript to run.</p></noscript>
+<script src="assets/screens.js"></script>
+<script src="assets/connect.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
